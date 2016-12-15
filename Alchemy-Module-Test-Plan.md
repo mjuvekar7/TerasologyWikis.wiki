@@ -33,8 +33,25 @@ Tool Recipes (all the tools require a 'Hammer' recipe tool):
 
 ___
 
+##Herb Tests
+1. Create a world and spawn the herbs in the list below using the given commands.
+2. Verify that each of the herbs spawns and has the correct texture.
+
+Commands for spawning herbs:
+* **Anti-Poison Herbs**: `give Alchemy:AntiPoisonHerb`
+* **Healing Herbs**: `give Alchemy:HealingHerb`
+* **Jump-Speed Herbs**: `give Alchemy:JumpSpeedHerb`
+* **Poison Herbs**: `give Alchemy:PoisonHerb`
+* **Regen Herbs**: `give Alchemy:PoisonHerb`
+* **Swim-Speed Herbs**: `give Alchemy:SwimSpeedHerb`
+* **Walk-Speed Herbs**: `give Alchemy:WalkSpeedHerb`
+
+___
+
 ##Brewing Tests
 1. Create a world and spawn a herbalism station using `give Alchemy:HerbalismStation`
+2. Obtain the required herbs.
+3. Use `give Potions:glassBottle` and `give Fluid:Water` to obtain glass bottles and water respectively.
 2. Press `e` to activate the station.
 3. Brew each of the potions in the list below according to the given recipes.
 4. Verify that each of them spawns and has the correct texture.
@@ -51,14 +68,3 @@ Brewing recipes (all recipes require a glass bottle):
 * **Regen Potion**: 2 regen herbs, 0.5 water
 * **Swim Speed Potion**: 2 swim-speed herbs, 0.5 water
 * **Walk Speed Potion**: 2 walk-speed herbs, 0.5 water
-
-The required ingredients can be obtained by using the following commands:
-* **Glass Bottles**: `give Potions:glassBottle`
-* **Anti-Poison Herbs**: `give Alchemy:AntiPoisonHerb`
-* **Healing Herbs**: `give Alchemy:HealingHerb`
-* **Jump-Speed Herbs**: `give Alchemy:JumpSpeedHerb`
-* **Poison Herbs**: `give Alchemy:PoisonHerb`
-* **Regen Herbs**: `give Alchemy:PoisonHerb`
-* **Swim-Speed Herbs**: `give Alchemy:SwimSpeedHerb`
-* **Walk-Speed Herbs**: `give Alchemy:WalkSpeedHerb`
-* **Water**: `give Fluid:Water`
