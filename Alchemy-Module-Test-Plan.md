@@ -1,0 +1,64 @@
+A test plan for the [Alchemy](https://github.com/Terasology/Alchemy) module for Terasology.
+
+___
+
+##Setup Test
+1. Download or update the Alchemy module and its dependencies.
+2. Create a new world with only the Alchemy module and its dependencies activated.
+3. Check that the world is created and loads without crashes or other such issues.
+
+___
+
+##Herbalism Station Test
+1. Create a world as specified in the *Setup Test* above.
+2. Spawn a herbalism station in the game using the command `give Alchemy:HerbalismStation `.
+3. Verify that it spawned and that its texture and name exist.
+4. Press `e` while pointing at the station to activate it.
+5. Verify that the herbalism screen is correctly displayed.
+
+___
+
+##Tool Crafting Tests
+1. Create a world and spawn a crafting station using the command `give WorkstationCrafting:StandardStonecraftingStation`.
+2. Use `give WorkstationCrafting:glass` and `give WorkstationCrafting:clay` to obtain the required amounts of glass and clay respectively.
+2. Press `e` while pointing at the crafting station to activate it.
+3. Craft each of the items in the list below using the given recipes.
+4. Verify that each of them spawns and has the correct texture.
+
+Tool Recipes (all the tools require a 'Hammer' recipe tool):
+* **Glass Bottle**: 3 Glass
+* **Glass Vial**: 1 Glass
+* **Tough Glass Bottle**: 4 Glass
+* **Mortar and Pestle**: 3 Clay
+
+___
+
+##Brewing Tests
+1. Create a world and spawn a herbalism station using `give Alchemy:HerbalismStation`
+2. Press `e` to activate the station.
+3. Brew each of the potions in the list below according to the given recipes.
+4. Verify that each of them spawns and has the correct texture.
+
+Brewing recipes (all recipes require a glass bottle):
+* **All Speed Potion**: 2 walk-speed herbs, 2 swim-speed herbs, 2 jump-speed herbs, 0.5 water
+* **Cure All Potion**: 5 anti-poison herbs, 4 water
+* **Cure Poison Potion**: 2 anti-poison herbs, 1 water
+* **Double Jump Potion**: 1 walk-speed herb, 1 swim-speed herb, 0.5 water
+* **Heal Potion**: 2 healing herbs, 0.5 water
+* **Health Boost Potion**: 4 healing herbs, 1 water
+* **Jump Speed Potion**: 1 walk-speed herb, 1 swim-speed herb, 0.5 water
+* **Poison Potion**: 2 poison herbs, 0.5 water
+* **Regen Potion**: 2 regen herbs, 0.5 water
+* **Swim Speed Potion**: 2 swim-speed herbs, 0.5 water
+* **Walk Speed Potion**: 2 walk-speed herbs, 0.5 water
+
+The required ingredients can be obtained by using the following commands:
+* **Glass Bottles**: `give Potions:glassBottle`
+* **Anti-Poison Herbs**: `give Alchemy:AntiPoisonHerb`
+* **Healing Herbs**: `give Alchemy:HealingHerb`
+* **Jump-Speed Herbs**: `give Alchemy:JumpSpeedHerb`
+* **Poison Herbs**: `give Alchemy:PoisonHerb`
+* **Regen Herbs**: `give Alchemy:PoisonHerb`
+* **Swim-Speed Herbs**: `give Alchemy:SwimSpeedHerb`
+* **Walk-Speed Herbs**: `give Alchemy:WalkSpeedHerb`
+* **Water**: `give Fluid:Water`
