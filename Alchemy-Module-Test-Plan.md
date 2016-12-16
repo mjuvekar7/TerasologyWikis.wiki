@@ -28,7 +28,7 @@ ___
 7. Craft each of the items in the list below using the given recipes.
 8. Verify that each of them spawns and has the correct texture.
 
-Tool Recipes (all the tools require a 'Hammer' recipe tool):
+Tool Recipes:
 * **Glass Bottle**: 3 Glass
 * **Glass Vial**: 1 Glass
 * **Tough Glass Bottle**: 4 Glass
