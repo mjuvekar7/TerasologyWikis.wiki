@@ -11,9 +11,9 @@ ___
 
 ##Herbalism Station Test
 1. Create a world as specified in the *Setup Test* above.
-2. Spawn a herbalism station in the game using the command `give Alchemy:HerbalismStation `.
-3. Verify that it spawned and that its texture and name exist.
-4. Press `e` while pointing at the station to activate it.
+2. Spawn a herbalism station in the game using the command `give portableherbalismstation `.
+3. Verify that it spawned with the correct texture.
+4. Press right click while holding it to activate it
 5. Verify that the herbalism screen is correctly displayed.
 
 ___
@@ -50,10 +50,10 @@ Commands for spawning herbs:
 ___
 
 ##Brewing Tests
-1. Create a world and spawn a herbalism station using `give Alchemy:HerbalismStation`
+1. Create a world and spawn a herbalism station using `give portableherbalismstation`
 2. Obtain the required herbs.
 3. Use `give Potions:glassBottle` and `give Fluid:Water` to obtain glass bottles and water respectively.
-2. Press `e` to activate the station.
+2. Press right-click to activate the station while holding it.
 3. Brew each of the potions in the list below according to the given recipes.
 4. Verify that each of them spawns and has the correct texture.
 
