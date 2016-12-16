@@ -21,9 +21,9 @@ ___
 ##Tool Crafting Tests
 1. Create a world and spawn a crafting station using the command `give WorkstationCrafting:StandardStonecraftingStation`.
 2. Use `give WorkstationCrafting:glass` and `give WorkstationCrafting:clay` to obtain the required amounts of glass and clay respectively.
-2. Press `e` while pointing at the crafting station to activate it.
-3. Craft each of the items in the list below using the given recipes.
-4. Verify that each of them spawns and has the correct texture.
+3. Press `e` while pointing at the crafting station to activate it.
+4. Craft each of the items in the list below using the given recipes.
+5. Verify that each of them spawns and has the correct texture.
 
 Tool Recipes (all the tools require a 'Hammer' recipe tool):
 * **Glass Bottle**: 3 Glass
@@ -68,3 +68,10 @@ Brewing recipes (all recipes require a glass bottle):
 * **Regen Potion**: 2 regen herbs, 0.5 water
 * **Swim Speed Potion**: 2 swim-speed herbs, 0.5 water
 * **Walk Speed Potion**: 2 walk-speed herbs, 0.5 water
+
+___
+
+##Herb Generation Test (Not working yet)
+1. Create a world with the following seed: `TODO`
+2. After spawning, verify that all the herbs in the *Herb Tests* section spawn near you.
+3. Verify that the herbs can be collected and that they have the correct textures.
