@@ -74,4 +74,4 @@ ___
 ##Herb Generation Test (Not working yet)
 1. Create a world with the following seed: `TODO`
 2. After spawning, verify that all the herbs in the *Herb Tests* section spawn near you.
-3. Verify that the herbs can be collected and that they have the correct textures.
+3. Verify that each of the herbs can be collected and that it has the correct texture.
