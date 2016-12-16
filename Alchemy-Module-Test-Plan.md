@@ -21,9 +21,10 @@ ___
 ##Tool Crafting Tests
 1. Create a world and spawn a crafting station using the command `give WorkstationCrafting:StandardStonecraftingStation`.
 2. Use `give WorkstationCrafting:glass` and `give WorkstationCrafting:clay` to obtain the required amounts of glass and clay respectively.
-3. Press `e` while pointing at the crafting station to activate it.
-4. Craft each of the items in the list below using the given recipes.
-5. Verify that each of them spawns and has the correct texture.
+3. Use `give Stonecrafting:StoneHammer` to obtain hammers.
+4. Press `e` while pointing at the crafting station to activate it.
+5. Craft each of the items in the list below using the given recipes.
+6. Verify that each of them spawns and has the correct texture.
 
 Tool Recipes (all the tools require a 'Hammer' recipe tool):
 * **Glass Bottle**: 3 Glass
