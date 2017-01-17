@@ -12,13 +12,13 @@ The primary building block of the Genome module is the Genome Component. This co
 
 Each genome type corresponds to a certain *Genome Definition*. This object common properties of all genes of the given type, namely the breeding algorithm used and the genome map of genes of the type (the genome map is used to determine what property of the individual a certain gene governs).
 
-The module also introduces a new component system: the **Genome Registry**. This component system contains a map between genome type IDs and the corresponding genome definitions, and is used to get the genome definition for a given type and to register new genome types.
+The module also introduces a new component system: the *Genome Registry*. This component system contains a map between genome type IDs and the corresponding genome definitions, and is used to get the genome definition for a given type and to register new genome types.
 
-The main mechanism used by the Genome module during breeding consists of various **Breeding Algorithms**. Breeding algorithms are classes which implement the Breeding Algorithm interface. These classes must define two methods:
+The main mechanism used by the Genome module during breeding consists of various *Breeding Algorithms*. Breeding algorithms are classes which implement the Breeding Algorithm interface. These classes must define two methods:
 * **canCross(String, String)**: This method determines whether two given gene sequences can be crossed to form an offspring.
 * **produceCross(String, String)**: This method produces a gene sequence produced by crossing two given parent gene sequences.
 
-A **Genome Manager** interface is also defined. Genome managers combine all the systems described above and interface them with the actual entity system. They define methods which use the above mentioned objects to determine whether two given organisms can breed and to cross the genomes of the given organisms according to an appropriate breeding algorithm to generate the genome component of the offspring and to add the component to the offspring entity.
+A *Genome Manager* interface is also defined. Genome managers combine all the systems described above and interface them with the actual entity system. They define methods which use the above mentioned objects to determine whether two given organisms can breed and to cross the genomes of the given organisms according to an appropriate breeding algorithm to generate the genome component of the offspring and to add the component to the offspring entity.
 
 # Extensibility
 
